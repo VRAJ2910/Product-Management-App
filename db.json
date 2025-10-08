@@ -1,0 +1,74 @@
+{
+  "products": [
+    {
+      "title": "Blue Shirt",
+      "price": 699,
+      "category": "Clothing",
+      "image": "https://thefoomer.in/cdn/shop/files/jpeg-optimizer_PATP7047.jpg?v=1683819034",
+      "id": "1"
+    },
+    {
+      "title": "Denim Shirt",
+      "price": 1999,
+      "category": "Clothing",
+      "image": "https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/32530508/2025/3/25/8857d0be-252e-4809-9b33-0139b0757bfc1742884977994-Roadster-Men-Shirts-931742884977562-1.jpg",
+      "id": "2"
+    },
+    {
+      "id": "8917",
+      "title": "White Shirt",
+      "price": 1999,
+      "category": "Clothing",
+      "image": "https://thefoomer.in/cdn/shop/files/jpeg-optimizer_PATP2505.jpg?v=1700626908"
+    },
+    {
+      "title": "Skechers",
+      "price": 3999,
+      "category": "Footwear",
+      "image": "https://www.skechers.in/on/demandware.static/-/Sites-skechers_india/default/dw9f322507/images/large/197976552838-1.jpg",
+      "id": "c28c"
+    },
+    {
+      "title": "Nike Shoes",
+      "price": 11895,
+      "category": "Footwear",
+      "image": "https://m.media-amazon.com/images/I/61LFuEQGv5L._UY1000_.jpg",
+      "id": "9a82"
+    },
+    {
+      "id": "88f3",
+      "title": "Campus Shoes",
+      "price": 1517,
+      "category": "Footwear",
+      "image": "https://m.media-amazon.com/images/I/616Pq63RHDL._UY1000_.jpg"
+    },
+    {
+      "id": "5ca9",
+      "title": "Gibonnte Men's Lycra",
+      "price": 409,
+      "category": "Trousers",
+      "image": "https://m.media-amazon.com/images/I/81lJDP67cSL._UY1100_.jpg"
+    },
+    {
+      "id": "8cbb",
+      "title": "Campus Sutra",
+      "price": 609,
+      "category": "Trousers",
+      "image": "https://campussutra.com/cdn/shop/files/CSMSSTR7303_1_97ba8929-7933-4514-a158-10338bbdcecf.jpg?v=1756725526"
+    },
+    {
+      "id": "49a8",
+      "title": "Xkiss Cargo Pants",
+      "price": 899,
+      "category": "Trousers",
+      "image": "https://images-cdn.ubuy.co.in/65dc63038846fa63a55272ee-cargo-pants-men-streetwear-hip-hop-pants.jpg"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "admin"
+    }
+  ]
+}
